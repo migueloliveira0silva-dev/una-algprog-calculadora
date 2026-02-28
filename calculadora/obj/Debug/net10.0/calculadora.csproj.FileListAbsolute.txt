@@ -1,0 +1,14 @@
+c:\Users\aluno\Documents\calculadora\obj\Debug\net10.0\calculadora.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\aluno\Documents\calculadora\obj\Debug\net10.0\calculadora.AssemblyInfoInputs.cache
+c:\Users\aluno\Documents\calculadora\obj\Debug\net10.0\calculadora.AssemblyInfo.cs
+c:\Users\aluno\Documents\calculadora\obj\Debug\net10.0\calculadora.csproj.CoreCompileInputs.cache
+c:\Users\aluno\Documents\calculadora\bin\Debug\net10.0\calculadora.exe
+C:\Users\aluno\Documents\calculadora\bin\Debug\net10.0\calculadora.deps.json
+C:\Users\aluno\Documents\calculadora\bin\Debug\net10.0\calculadora.runtimeconfig.json
+c:\Users\aluno\Documents\calculadora\bin\Debug\net10.0\calculadora.dll
+c:\Users\aluno\Documents\calculadora\bin\Debug\net10.0\calculadora.pdb
+c:\Users\aluno\Documents\calculadora\obj\Debug\net10.0\calculadora.dll
+c:\Users\aluno\Documents\calculadora\obj\Debug\net10.0\refint\calculadora.dll
+c:\Users\aluno\Documents\calculadora\obj\Debug\net10.0\calculadora.pdb
+C:\Users\aluno\Documents\calculadora\obj\Debug\net10.0\calculadora.genruntimeconfig.cache
+C:\Users\aluno\Documents\calculadora\obj\Debug\net10.0\ref\calculadora.dll
