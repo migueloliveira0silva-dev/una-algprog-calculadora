@@ -1,6 +1,11 @@
 # pratica-calculadora
 
-<Project Sdk="Microsoft.NET.Sdk">
+exercicio 1: dotnet new list: webapi 
+
+exercicio 2: console -n Calculadora -f net10.0
+
+
+exercicio 3: <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
